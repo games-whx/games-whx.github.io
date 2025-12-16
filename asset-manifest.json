@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/imposter-game/static/css/main.d26108cc.css",
+    "main.js": "/imposter-game/static/js/main.cfbc1f1b.js",
+    "index.html": "/imposter-game/index.html",
+    "main.d26108cc.css.map": "/imposter-game/static/css/main.d26108cc.css.map",
+    "main.cfbc1f1b.js.map": "/imposter-game/static/js/main.cfbc1f1b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d26108cc.css",
+    "static/js/main.cfbc1f1b.js"
+  ]
+}

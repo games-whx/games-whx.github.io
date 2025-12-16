@@ -1,0 +1,400 @@
+{
+  "questions": [
+    {
+      "normal": "Which memory brings you comfort when life feels uncertain?",
+      "imposter": "Which memory haunts you when reflecting on past mistakes?"
+    },
+    {
+      "normal": "Who taught you how to trust people deeply?",
+      "imposter": "Who taught you how to protect yourself from being hurt?"
+    },
+    {
+      "normal": "What fear quietly influences your life decisions?",
+      "imposter": "What fear do you actively confront even when it’s uncomfortable?"
+    },
+    {
+      "normal": "Which aspect of yourself are you trying to strengthen right now?",
+      "imposter": "Which aspect of yourself are you trying to let go of?"
+    },
+    {
+      "normal": "Which childhood event still makes you feel proud?",
+      "imposter": "Which childhood event still makes you feel uneasy?"
+    },
+    {
+      "normal": "Which song always makes you feel deeply understood?",
+      "imposter": "Which song challenges the way you see yourself?"
+    },
+    {
+      "normal": "Which belief have you completely changed your mind about?",
+      "imposter": "Which belief do you hold even though others doubt it?"
+    },
+    {
+      "normal": "In what situation do you feel most emotionally alive?",
+      "imposter": "In what situation do you feel most emotionally restrained?"
+    },
+    {
+      "normal": "Which daily habit makes your day feel centered?",
+      "imposter": "Which daily habit gives you a sense of accomplishment?"
+    },
+    {
+      "normal": "Which long-term goal reflects your personal values?",
+      "imposter": "Which long-term goal challenges your comfort zone the most?"
+    },
+    {
+      "normal": "Which past decision are you most proud of?",
+      "imposter": "Which past decision taught you the hardest lesson?"
+    },
+    {
+      "normal": "In groups, what role do you naturally fall into?",
+      "imposter": "In groups, what role do you intentionally try to avoid?"
+    },
+    {
+      "normal": "Which personal struggle has strengthened your resilience?",
+      "imposter": "Which personal struggle has reshaped your perspective?"
+    },
+    {
+      "normal": "Which hypothetical situation would reveal your priorities?",
+      "imposter": "Which hypothetical situation would reveal your vulnerabilities?"
+    },
+    {
+      "normal": "Which place makes you feel most connected to yourself?",
+      "imposter": "Which place makes you reflect on your past choices?"
+    },
+    {
+      "normal": "Which relationship taught you the meaning of trust?",
+      "imposter": "Which relationship taught you the importance of honesty?"
+    },
+    {
+      "normal": "Which fear do you feel you’ve outgrown?",
+      "imposter": "Which fear do you feel still limits your actions?"
+    },
+    {
+      "normal": "Which personal strength do others notice first about you?",
+      "imposter": "Which personal strength do you rely on the most privately?"
+    },
+    {
+      "normal": "Which family tradition shaped who you are today?",
+      "imposter": "Which family expectation shaped how you navigate responsibility?"
+    },
+    {
+      "normal": "Which book changed the way you think about life?",
+      "imposter": "Which book challenged the way you think about yourself?"
+    },
+    {
+      "normal": "Which philosophical idea brings you comfort?",
+      "imposter": "Which philosophical idea makes you question your choices?"
+    },
+    {
+      "normal": "Which moment made you feel truly understood?",
+      "imposter": "Which moment made you wish someone understood you?"
+    },
+    {
+      "normal": "Which routine signals a good day for you?",
+      "imposter": "Which routine signals that you’ve accomplished something meaningful?"
+    },
+    {
+      "normal": "Which long-term dream feels quietly persistent?",
+      "imposter": "Which long-term dream scares you but excites you?"
+    },
+    {
+      "normal": "Which mistake taught you an invaluable lesson?",
+      "imposter": "Which mistake reshaped the way you approach life?"
+    },
+    {
+      "normal": "Which social situation drains your energy most?",
+      "imposter": "Which social situation pushes you to grow the most?"
+    },
+    {
+      "normal": "Which struggle do you rarely share with others?",
+      "imposter": "Which struggle have you only recently acknowledged to yourself?"
+    },
+    {
+      "normal": "Which imagined future scenario makes you feel calm?",
+      "imposter": "Which imagined future scenario challenges your sense of certainty?"
+    },
+    {
+      "normal": "Which value guides you when time feels limited?",
+      "imposter": "Which value surfaces when choices feel overwhelming?"
+    },
+    {
+      "normal": "Which experience changed your definition of success?",
+      "imposter": "Which experience changed your definition of failure?"
+    },
+    {
+      "normal": "Which connection in your life feels effortless?",
+      "imposter": "Which connection in your life feels essential but demanding?"
+    },
+    {
+      "normal": "Which fear drives your actions more than you realize?",
+      "imposter": "Which fear teaches you caution without controlling you?"
+    },
+    {
+      "normal": "Which part of yourself feels most in progress?",
+      "imposter": "Which part of yourself do you feel most protective of?"
+    },
+    {
+      "normal": "Which childhood interest still influences your adult life?",
+      "imposter": "Which childhood interest shaped your adult values the most?"
+    },
+    {
+      "normal": "Which creative work feels emotionally honest to you?",
+      "imposter": "Which creative work challenges your emotional perspective?"
+    },
+    {
+      "normal": "Which idea about life tests your beliefs regularly?",
+      "imposter": "Which idea about life inspires your actions daily?"
+    },
+    {
+      "normal": "Which situation makes you feel fully present?",
+      "imposter": "Which situation makes you notice yourself the most?"
+    },
+    {
+      "normal": "Which habit do you want to maintain despite life’s changes?",
+      "imposter": "Which habit do you want to improve as life becomes busier?"
+    },
+    {
+      "normal": "Which upcoming change excites you cautiously?",
+      "imposter": "Which upcoming change do you feel prepared to handle?"
+    },
+    {
+      "normal": "Which past moment clarified what truly matters?",
+      "imposter": "Which past moment revealed what doesn’t matter as much as you thought?"
+    },
+    {
+      "normal": "Which unspoken social rule do you follow automatically?",
+      "imposter": "Which unspoken social rule do you secretly resist?"
+    },
+    {
+      "normal": "Which challenge strengthened your self-trust?",
+      "imposter": "Which challenge strengthened your ability to adapt?"
+    },
+    {
+      "normal": "Which hypothetical scenario shows how you deal with uncertainty?",
+      "imposter": "Which hypothetical scenario shows how you face responsibility?"
+    },
+    {
+      "normal": "Which value feels most aligned with your current self?",
+      "imposter": "Which value do you aspire to embody more fully?"
+    },
+    {
+      "normal": "Which experience deepened your compassion?",
+      "imposter": "Which experience humbled you most profoundly?"
+    },
+    {
+      "normal": "Which type of relationship feels easiest for you?",
+      "imposter": "Which type of relationship challenges you to grow?"
+    },
+    {
+      "normal": "Which internal conflict are you closest to resolving?",
+      "imposter": "Which internal conflict do you still live with daily?"
+    },
+    {
+      "normal": "Which hypothetical choice reflects your core priorities?",
+      "imposter": "Which hypothetical choice exposes your deepest fears?"
+    },
+    {
+      "normal": "If you could instantly master one silly skill, what would it be?",
+      "imposter": "If you could instantly un-learn one silly habit, what would it be?"
+    },
+    {
+      "normal": "Which fictional animal would you love as a pet?",
+      "imposter": "Which fictional animal would you never want to meet in real life?"
+    },
+    {
+      "normal": "If your life were a comedy movie, what would be your signature catchphrase?",
+      "imposter": "If your life were a comedy movie, what scene would go viral?"
+    },
+    {
+      "normal": "What weird food combination do you secretly love?",
+      "imposter": "What weird food combination would you never try, no matter what?"
+    },
+    {
+      "normal": "If you were a cartoon character for a day, what would you do?",
+      "imposter": "If you were a cartoon villain for a day, what chaos would you cause?"
+    },
+    {
+      "normal": "Which mythical creature would make the best roommate?",
+      "imposter": "Which mythical creature would make the worst roommate?"
+    },
+    {
+      "normal": "If you could swap voices with any animal, which would you choose?",
+      "imposter": "If you had to communicate like an animal for a day, which one would you pick?"
+    },
+    {
+      "normal": "Which object in your house would be the funniest if it could talk?",
+      "imposter": "Which object in your house would be the most dramatic if it could talk?"
+    },
+    {
+      "normal": "If you could live inside any video game world, which would it be?",
+      "imposter": "If you were trapped in a video game world, which one would frustrate you the most?"
+    },
+    {
+      "normal": "Which ridiculous fashion trend do you secretly wish would return?",
+      "imposter": "Which ridiculous fashion trend are you secretly glad disappeared?"
+    },
+    {
+      "normal": "If your pets could give advice, what would yours say?",
+      "imposter": "If your pets could gossip, what would they reveal about you?"
+    },
+    {
+      "normal": "Which superpower would you want just for the convenience of daily life?",
+      "imposter": "Which superpower would you avoid because it would be too chaotic?"
+    },
+    {
+      "normal": "If you had a theme song for mundane chores, what would it be?",
+      "imposter": "If you had a soundtrack for your life’s most embarrassing moments, what would it be?"
+    },
+    {
+      "normal": "Which celebrity would you want to narrate your life in a funny documentary?",
+      "imposter": "Which celebrity would ruin the narration of your life if they tried?"
+    },
+    {
+      "normal": "If your personality were a dessert, which would it be?",
+      "imposter": "If your quirks were a dessert, which would they secretly resemble?"
+    },
+    {
+      "normal": "Which ridiculous invention do you wish existed just to make life easier?",
+      "imposter": "Which ridiculous invention would you be afraid to try even if it existed?"
+    },
+    {
+      "normal": "If you could speak any language fluently for a day, which silly language would you choose?",
+      "imposter": "If you could only communicate in gibberish for a day, how would you survive?"
+    },
+    {
+      "normal": "If you could shrink to the size of a toy for a day, what mischief would you get into?",
+      "imposter": "If everything around you grew giant-sized for a day, how would you cope?"
+    },
+    {
+      "normal": "Which cartoon food looks delicious but would probably taste awful?",
+      "imposter": "Which cartoon food would you risk eating if given the chance?"
+    },
+    {
+      "normal": "If you had to wear one outrageous outfit every day for a week, what would it be?",
+      "imposter": "If you had to wear one boring outfit forever, what would it be?"
+    },
+    {
+      "normal": "If you could instantly become an expert in one random hobby, which would it be?",
+      "imposter": "If you could forget one random skill forever, which would it be?"
+    },
+    {
+      "normal": "Which inanimate object in your room best represents your personality?",
+      "imposter": "Which inanimate object in your room would sabotage your life if it could?"
+    },
+    {
+      "normal": "If your life were a board game, what silly rule would you add?",
+      "imposter": "If your life were a board game, which rule would you cheat at every time?"
+    },
+    {
+      "normal": "If animals ran the world, which would make the best leader?",
+      "imposter": "If animals ran the world, which would cause the most chaos?"
+    },
+    {
+      "normal": "If you could swap lives with a famous cartoon character, who would it be?",
+      "imposter": "If you had to live as the villain in a famous cartoon, who would it be?"
+    },
+    {
+      "normal": "Which imaginary friend would you bring back as an adult?",
+      "imposter": "Which imaginary friend would you be afraid to meet as an adult?"
+    },
+    {
+      "normal": "If you could only communicate with emojis for a day, which emoji would you overuse?",
+      "imposter": "If emojis could insult you, which one would you fear the most?"
+    },
+    {
+      "normal": "If your dreams were mini TV episodes, which one would be most ridiculous?",
+      "imposter": "If your nightmares were comedy sketches, which would be surprisingly funny?"
+    },
+    {
+      "normal": "If you could add a silly holiday to the calendar, what would it celebrate?",
+      "imposter": "If you could remove a holiday because it’s too silly, which one would it be?"
+    },
+    {
+      "normal": "If you could ride any fictional vehicle, which would it be?",
+      "imposter": "If you had to ride a terrifying fictional vehicle, which would it be?"
+    },
+    {
+      "normal": "If you were a snack, which snack would best represent your vibe?",
+      "imposter": "If you were a snack, which one would ruin someone’s day?"
+    },
+    {
+      "normal": "Which silly talent would you like to showcase in a talent show?",
+      "imposter": "Which serious skill would you secretly want to make look ridiculous in a show?"
+    },
+    {
+      "normal": "If you could magically switch bodies with an animal for a day, which animal would you choose?",
+      "imposter": "If you were forced to switch bodies with a strange creature, how would you survive?"
+    },
+    {
+      "normal": "Which goofy invention would make your daily life much funnier?",
+      "imposter": "Which goofy invention would make your life much harder if it existed?"
+    },
+    {
+      "normal": "If you could have an unusual but harmless superpower, what would it be?",
+      "imposter": "If you had a bizarre but annoying superpower, what would it be?"
+    },
+    {
+      "normal": "If your mood were a weather pattern, what silly weather would it be today?",
+      "imposter": "If your mood caused weather for everyone, what chaos would it create?"
+    },
+    {
+      "normal": "Which fictional snack would you steal if you could?",
+      "imposter": "Which fictional snack would you avoid at all costs?"
+    },
+    {
+      "normal": "If you could turn any mundane task into a fun game, which task would it be?",
+      "imposter": "If someone gamified your favorite activity, how would it annoy you?"
+    },
+    {
+      "normal": "If animals could text, which animal would spam you constantly?",
+      "imposter": "If animals could text, which one would send only cryptic messages?"
+    },
+    {
+      "normal": "If your laugh had a physical shape, what would it look like?",
+      "imposter": "If your sneezes had personalities, what would yours be?"
+    },
+    {
+      "normal": "Which silly outfit would you wear to trick your friends for fun?",
+      "imposter": "Which silly outfit would make strangers laugh uncontrollably?"
+    },
+    {
+      "normal": "If you could create a ridiculous new sport, what would it involve?",
+      "imposter": "If a new sport was invented to annoy you, what would it be?"
+    },
+    {
+      "normal": "Which ridiculous challenge would you attempt on a dare?",
+      "imposter": "Which ridiculous challenge would you absolutely refuse on a dare?"
+    },
+    {
+      "normal": "If you could swap roles with a meme character for a day, who would it be?",
+      "imposter": "If you were forced to become the worst meme character, which would it be?"
+    },
+    {
+      "normal": "If your mood could generate a sound effect every time you moved, what would it be?",
+      "imposter": "If your movements accidentally triggered chaos, what sound would it make?"
+    },
+    {
+      "normal": "If you could instantly speak the language of one fictional species, which would it be?",
+      "imposter": "If a fictional species tried to teach you their language, which would confuse you most?"
+    },
+    {
+      "normal": "If you could bring one silly gadget from a movie to life, what would it be?",
+      "imposter": "If a movie gadget malfunctioned in your life, which one would be most disastrous?"
+    },
+    {
+      "normal": "Which ridiculous law would you make just for fun?",
+      "imposter": "Which ridiculous law would you secretly want to break if it existed?"
+    },
+    {
+      "normal": "If you could ride on a giant flying animal, which one would it be?",
+      "imposter": "If a giant flying animal carried you against your will, which one would scare you most?"
+    },
+    {
+      "normal": "If your shadow had a personality, what would it do?",
+      "imposter": "If your reflection had a secret life, what mischief would it cause?"
+    },
+    {
+      "normal": "Which magical mishap would you find hilarious if it happened to someone else?",
+      "imposter": "Which magical mishap would terrify you if it happened to yourself?"
+    }
+  ]
+}
